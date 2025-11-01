@@ -1,0 +1,63 @@
+body {
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 14px;
+    line-height: 1.6;
+}
+
+#notulen-content {
+    padding: 40px;
+    border: 1px solid #ddd;
+    background-color: #fff;
+}
+
+h1, h2, h3, h4, h5, h6 {
+    font-family: 'Arial', sans-serif;
+    font-weight: bold;
+}
+
+h1 {
+    font-size: 24px;
+}
+
+h4 {
+    font-size: 16px;
+    border-bottom: 2px solid #333;
+    padding-bottom: 5px;
+    margin-top: 20px;
+}
+
+h5 {
+    font-size: 14px;
+}
+
+.poin-pembahasan {
+    padding-left: 20px;
+    border-left: 3px solid #ccc;
+}
+
+footer p {
+    margin-bottom: 5px;
+}
+
+/* Style untuk media print (saat tombol cetak ditekan) */
+@media print {
+    body {
+        font-size: 12pt;
+    }
+    .no-print {
+        display: none !important;
+    }
+    #notulen-content {
+        border: none;
+        padding: 0;
+    }
+    .container {
+        width: 100%;
+        max-width: 100%;
+        margin: 0;
+        padding: 0;
+    }
+    body {
+        -webkit-print-color-adjust: exact;
+    }
+}
